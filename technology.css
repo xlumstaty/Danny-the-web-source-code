@@ -1,0 +1,44 @@
+@font-face {
+    font-family: 'Terminal'; /*a name to be used later*/
+    src: url('fonts/BigBlue_TerminalPlus.TTF'); /*URL to font*/
+}
+
+@font-face {
+    font-family: 'Terminal1'; /*a name to be used later*/
+    src: url('fonts/BigBlue_Terminal_437TT.TTF'); /*URL to font*/
+}
+
+
+body {
+    font-family: 'Terminal', serif;
+    font-size: 20px;
+    background-color: black;
+    color: white;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-family: 'Terminal', serif;
+    font-size: 20px;
+}
+
+a:hover {
+    color: black;
+    background-color: white;
+}
+
+
+pre {
+    font-family: 'Terminal', serif;
+}
+
+.blink {
+      animation: blinker 1s steps(1, start) infinite;
+    }
+
+    @keyframes blinker {
+      50% {
+        visibility: hidden;
+    }
+}
